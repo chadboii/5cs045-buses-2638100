@@ -1,0 +1,19 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #f5f6fa; color: #232c40; font: 15px/1.5 Arial, sans-serif; }
+main { max-width: 1000px; margin: auto; padding: 28px 20px; }
+h1 { margin-top: 0; font-size: 27px; }
+a { color: #4c45c6; }
+button, .button { display: inline-block; cursor: pointer; background: #4c45c6; color: white; padding: 9px 15px; border: 0; border-radius: 6px; text-decoration: none; font: inherit; }
+form { max-width: 460px; background: white; padding: 20px; border-radius: 8px; }
+form a { margin-left: 12px; }
+label { display: block; font-weight: bold; }
+input, select, textarea { display: block; width: 100%; margin: 5px 0 16px; padding: 9px; border: 1px solid #bdc4d0; border-radius: 5px; font: inherit; }
+.search { display: flex; gap: 8px; align-items: center; margin-top: 18px; padding: 10px; }
+.search input { margin: 0; min-width: 80px; }
+.scroll { overflow-x: auto; margin-top: 18px; }
+table { width: 100%; border-collapse: collapse; background: white; }
+th, td { padding: 11px; text-align: left; border-bottom: 1px solid #ddd; }
+th { background: #4c45c6; color: white; }
+tr:hover { background: #f0f2f7; }
+td:last-child { white-space: nowrap; }
+td a + a { color: #ab2137; margin-left: 10px; }
